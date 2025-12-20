@@ -18,4 +18,4 @@ The program accepts both uppercase and lowercase inputs for units.
 1. Run the script:
 
 ```bash
-python weight_converter.py
+python weight-converter.py
